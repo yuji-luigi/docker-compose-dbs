@@ -1,0 +1,12 @@
+# Use the official MySQL image
+FROM mysql:8.0
+
+# Set environment variables for MySQL
+ENV MYSQL_DATABASE=mydatabase
+ENV MYSQL_ROOT_PASSWORD=password
+
+# Optional: Copy a custom configuration file into the container
+# COPY my-custom.cnf /etc/mysql/conf.d/
+
+# Expose the default MySQL port
+EXPOSE 3306
